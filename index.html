@@ -1015,7 +1015,7 @@ button.btn-secondary {
           <div class="hdr-main">DEPARTURES <span class="ko">일본 출발</span></div>
           <div class="hdr-sub">
             <span class="live-dot"></span>
-            <span id="updatedLabel">오키나와 제외 · 왕복 세금 포함</span>
+            <span id="updatedLabel">최저가 불러오는 중…</span>
           </div>
         </div>
       </div>
@@ -1537,7 +1537,8 @@ button.btn-secondary {
   function renderAll(animate) {
     if (DATA && DATA.updated_at) {
       document.getElementById('updatedLabel').textContent =
-        '수집 ' + DATA.updated_at.slice(5) + ' · 오키나와 제외 · ' + (DATA.total_flights || 0).toLocaleString('ko-KR') + '건';
+        '수집 ' + DATA.updated_at.slice(5) + ' · ' + (DATA.total_flights || 0).toLocaleString('ko-KR') + '건';
+      document.getElementById('updatedLabel').title = '오키나와 제외 · 왕복 세금 포함 · ' + (DATA.total_flights || 0).toLocaleString('ko-KR') + '건';
     }
     document.querySelectorAll('.mode-btn').forEach(function (b) {
       b.classList.toggle('active', b.getAttribute('data-mode') === state.mode);
