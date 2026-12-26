@@ -21,8 +21,16 @@ japan-flight-board-web/
 │   ├── board.json              # 공항·노선별 최저가 요약 + TOP3 + 월별 최저가
 │   ├── months.json             # 출발월 필터용 {월: {공항: {목적지: 최저가}}}
 │   └── weekend.json            # 주말 끼임(토·일) 최저가용 {공항: {목적지: 최저가}}
+├── icons/
+│   ├── icon-512.png            # 홈 화면 아이콘 (앰버 LED 비행기 · 스플릿플랩 타일)
+│   ├── icon-192.png
+│   └── apple-touch-icon.png    # 180×180 (삼성 인터넷·iOS 바로가기)
+├── favicon.svg                 # 탭용 벡터 파비콘
+├── favicon.png                 # 64×64 파비콘
+├── manifest.json               # PWA 매니페스트 (short_name: 일본 항공권)
 ├── scripts/
-│   └── build_data.py           # 데이터 수집·가공 (표준 라이브러리만 사용)
+│   ├── build_data.py           # 데이터 수집·가공 (표준 라이브러리만 사용)
+│   └── make_icons.py           # 아이콘 생성기 (Pillow, 4× 슈퍼샘플)
 ├── .github/workflows/
 │   └── update-data.yml         # 매일 08:30 KST 자동 갱신 + 수동 실행
 ├── .nojekyll                   # Jekyll 처리 생략
