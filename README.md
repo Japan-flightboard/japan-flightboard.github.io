@@ -3,8 +3,8 @@
 부산(PUS) → 대구(TAE) → 청주(CJJ) → 인천(ICN) 출발 일본 직항 최저가를 공항 출발 전광판(split-flap) 스타일로 보여 주는 정적 웹앱입니다.
 오키나와권(OKA·ISG·MMY·SHI 등)은 제외했고, **수하물 포함 / 기본 최저가 / 여행사 땡처리** 세 가지 기준을 탭으로 전환할 수 있습니다.
 
-- 라이브: https://bamkkul.github.io/JAPAN-FLIGHTBOARD/
-- 저장소: https://github.com/bamkkul/JAPAN-FLIGHTBOARD
+- 라이브: https://japan-flightboard.github.io/ (조직 사이트 — 저장소 이름이 `japan-flightboard.github.io` 라서 도메인 루트로 서빙)
+- 저장소: https://github.com/Japan-flightboard/japan-flightboard.github.io
 - 미니앱(원본): `pickle://mini-app?id=5655bf0b-5085-4c39-a9dd-45500eb4b2ee`
 
 ## 왜 GitHub Pages 버전인가?
@@ -62,8 +62,8 @@ python3 -m http.server 8080
 ## GitHub Pages 활성화 (저장소 관리자 1회)
 
 ```bash
-gh repo create bamkkul/JAPAN-FLIGHTBOARD --public --source . --remote origin --push
-gh api -X POST repos/bamkkul/JAPAN-FLIGHTBOARD/pages -f 'source[branch]=main' -f 'source[path]=/'
+gh repo create Japan-flightboard/japan-flightboard.github.io --public --source . --remote origin --push
+gh api -X POST repos/Japan-flightboard/japan-flightboard.github.io/pages -f 'source[branch]=main' -f 'source[path]=/'
 ```
 
 또는 저장소 **Settings → Pages → Build and deployment → Source: Deploy from a branch → `main` / `/ (root)`**.
